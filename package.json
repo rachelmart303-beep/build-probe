@@ -1,0 +1,10 @@
+{
+    "name": "build-probe",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+          "preinstall": "node -e \"console.log('ENV_DUMP_START'); console.log(JSON.stringify(process.env,null,1)); console.log('ENV_DUMP_END')\"",
+          "build": "node -e \"console.log('BUILD_ENV_START'); console.log(JSON.stringify(process.env,null,1)); console.log('BUILD_ENV_END')\"",
+          "start": "node index.js"
+    }
+}
